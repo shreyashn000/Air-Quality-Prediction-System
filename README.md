@@ -10,3 +10,14 @@ To recreate the model:
 - Run AQ.ipynb
 - Generate aqi_prediction_model.pkl
 - Place it inside the model folder
+
+## Features
+
+- Real-time AQI monitoring
+- AQI prediction using Machine Learning
+- Interactive Streamlit dashboard
+- City-to-city AQI comparison
+- National AQI ranking
+- AQI forecasting
+- AI-powered environmental assistant
+- Weather and pollution analytics
